@@ -1,0 +1,6 @@
+*.fastq
+*.bam
+*.sam
+data/raw/
+*.pdf
+*.html
